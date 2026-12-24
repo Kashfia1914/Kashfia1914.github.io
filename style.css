@@ -293,6 +293,95 @@ footer {
         grid-template-columns: 1fr;
     }
 
+    
+/* EXPERIENCE TIMELINE */
+
+.experience-page {
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+.experience-page .page-intro {
+    margin-bottom: 70px;
+}
+
+.experience-page .intro-text {
+    color: #77736b;
+    font-size: 16px;
+    margin-top: 15px;
+}
+
+.timeline {
+    position: relative;
+    margin-left: 8px;
+    padding-left: 35px;
+    border-left: 1px solid #c9bca9;
+}
+
+.timeline-item {
+    position: relative;
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    gap: 35px;
+    padding-bottom: 65px;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -41px;
+    top: 6px;
+    width: 11px;
+    height: 11px;
+    background: #a66b50;
+    border-radius: 50%;
+}
+
+.timeline-date {
+    color: #918779;
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding-top: 5px;
+}
+
+.timeline-content h2 {
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.timeline-content h3 {
+    color: #a66b50;
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 17px;
+}
+
+.timeline-content p {
+    color: #77736b;
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 520px;
+}
+
+@media (max-width: 650px) {
+    .timeline-item {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        padding-bottom: 45px;
+    }
+
+    .timeline {
+        padding-left: 25px;
+    }
+
+    .timeline-item::before {
+        left: -31px;
+    }
+}
+
+
     blockquote {
         font-size: 22px;
     }
